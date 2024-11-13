@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 482">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-2 {
+        fill: red;
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+        font-size: 70.5px;
+      }
+
+      .cls-3 {
+        fill: #333;
+        stroke: #000;
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+
+      .cls-4 {
+        fill: #603813;
+      }
+
+      .cls-5 {
+        fill: #fff;
+        font-family: Chalkduster, Chalkduster;
+        font-size: 58.91px;
+      }
+
+      .cls-6 {
+        letter-spacing: .02em;
+      }
+
+      .cls-7 {
+        letter-spacing: .04em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-4" y="293" width="880" height="189"/>
+    <rect class="cls-3" x="61.5" y="3.5" width="769" height="373"/>
+    <text class="cls-2" transform="translate(233.2 116.61) scale(1.83 1)"><tspan x="0" y="0">N</tspan><tspan class="cls-6" x="46.39" y="0">E</tspan><tspan class="cls-1" x="82.21" y="0">TFLIX</tspan></text>
+    <text class="cls-5" transform="translate(271.64 197.91) scale(1.11 1)"><tspan x="0" y="0">A</tspan><tspan class="cls-7" x="43.55" y="0">N</tspan><tspan x="87.87" y="0">D CHILL</tspan></text>
+  </g>
+</svg>

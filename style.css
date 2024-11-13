@@ -1,0 +1,289 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* menu */
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #a11c1c;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #1a1919;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+/* spil */
+#screen {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#start {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#game_over {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#level_complete {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#game_background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url(SVG/bak.png);
+  background-size: cover;
+}
+
+#game_elements {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/** baggrunde **/
+#start_background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url(svg/startskærm_1.svg);
+  background-size: cover;
+  pointer-events: none;
+}
+
+/* #game_foreground {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url(svg/forgrund.svg);
+  background-size: cover;
+} */
+
+/* #game_mellemgrund {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url(svg/mellemgrund.svg);
+  background-size: cover;
+  pointer-events: none;
+} */
+
+#game_ui {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+/* ui-elementer */
+#score_board {
+  width: 6%;
+  aspect-ratio: 799/250;
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  /* background-image: url(SVG/point.svg); */
+  background-size: cover;
+}
+#life_board {
+  width: 9%;
+  aspect-ratio: 620/250;
+  position: absolute;
+  top: 17%;
+  left: 3%;
+  /* background-image: url(SVG/liv.svg); */
+  background-size: cover;
+}
+#time_board {
+  width: 3%;
+  aspect-ratio: 100/150;
+  position: absolute;
+  top: 7%;
+  left: 3%;
+  /* background-image: url(SVG/tid.svg); */
+  background-size: cover;
+}
+
+/* god/ond */
+#godpop_container {
+  width: 8%;
+  aspect-ratio: 530/398;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+#godpop_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(SVG/god.svg);
+  background-size: cover;
+}
+#ondpop_container {
+  width: 8%;
+  aspect-ratio: 530/398;
+  position: absolute;
+  top: 20%;
+  left: 20%;
+}
+#ondpop_sprite {
+  width: 100%;
+  height: 100%;
+  background-image: url(SVG/ond.svg);
+  background-size: cover;
+}
+/* positioner */
+
+/* animationer */
+.flyv {
+  animation-name: flying_kf;
+  animation-duration: 6s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+@keyframes flying_kf {
+  0% {
+    translate: 0 900%;
+  }
+  100% {
+    translate: 0 -600%;
+  }
+}
+
+.frys {
+  animation-play-state: paused;
+}
+
+.forsvind {
+  animation-name: forsvind_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes forsvind_kf {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+.drej {
+  animation-name: drej_kf;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes drej_kf {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.zoom_out {
+  animation-name: zoom_out_kf;
+  animation-duration: 1.5s;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes zoom_out_kf {
+  from {
+    scale: 100%;
+  }
+  to {
+    scale: 10%;
+  }
+}
