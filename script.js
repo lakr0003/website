@@ -20,14 +20,14 @@ function startSpillet() {
   // Udskriv point
   document.querySelector("#point_vis").textContent = "Point = " + point;
 
-  //start flying animationer på god
-  god1.classList.add("flyv");
+  //start flying animationer på god samt random delay og poisition
+  god1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
 
   //klik på god
   god1.addEventListener("mousedown", godClickHandler);
 
-  //start flying animationer på ond
-  ond1.classList.add("flyv");
+  //start flying animationer på god samt random delay og poisition
+  ond1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
 
   //klik på ond
   ond1.addEventListener("mousedown", ondClickHandler);
@@ -43,36 +43,36 @@ function godClickHandler() {
   point++;
   // Udskriv point
   document.querySelector("#point_vis").textContent = "Point = " + point;
-  //forsvind-animation færdig
-  god1.addEventListener("animationend", godReset);
+
   // Sluk for "klik"/"mousedown" så man ikke kan klikke flere gange
   god1.removeEventListener("mousedown", godClickHandler);
+  //forsvind-animation færdig
+  god1.addEventListener("animationend", godReset);
 }
 function godReset() {
   console.log("godReset");
   //fjern alle classes på god
   god1.classList = "";
+  document.querySelector("#godpop_sprite").classList = "";
   //force reflow --> gør så man kan køre en animation flere gange
-  document.querySelector("#godpop_sprite").offsetLeft;
-  //start flyv-animation på god
-  document.querySelector("#godpop_sprite").classList.add("flyv");
+  document.querySelector("#godpop_container").offsetLeft;
+  //start flying animationer på god samt random delay og poisition
+  god1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
+  // gør så man kan klikke på god igen
+  god1.addEventListener("mousedown", godClickHandler);
 }
 
 function ondClickHandler() {
   console.log("ondClickHandler");
   //frys flyv animation
   ond1.classList.add("frys");
-  //start drej-animationer på ond
-  document.querySelector("#ondpop_sprite").classList.add("drej");
-
-  //start zoom-out-aniamtion på ond - fungere ikke
-  //document.querySelector("#ondpop_sprite").classList.add("zoom_out");
-
+  //start forsvind-aniamtion på ond - fungere ikke
+  document.querySelector("#ondpop_sprite").classList.add("forsvind");
   // træk 1 point fra
   point--;
   // Udskriv point
   document.querySelector("#point_vis").textContent = "Point = " + point;
-  //drej-animation færdig
+  //forsvind-animation færdig
   ond1.addEventListener("animationend", ondReset);
   // Sluk for "klik"/"mousedown" så man ikke kan klikke flere gange
   ond1.removeEventListener("mousedown", ondClickHandler);
@@ -82,8 +82,16 @@ function ondReset() {
   console.log("ondReset");
   //fjern alle classes på ond
   ond1.classList = "";
+  document.querySelector("#ondpop_sprite").classList = "";
   //force reflow --> gør så man kan køre en animation flere gange
   ond1.offsetLeft;
-  //start flyv-animation på ond
-  document.querySelector("#ondpop_sprite").classList.add("flyv");
+  //start flying animationer på god samt random delay og poisition
+  ond1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
+  // gør så man kan klikke på god igen
+  ond1.addEventListener("mousedown", ondClickHandler);
+}
+
+// Random poisitioner
+function nyRand(max) {
+  return Math.floor(Math.random() * max) + 1;
 }

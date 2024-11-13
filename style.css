@@ -192,8 +192,8 @@ nav {
   width: 8%;
   aspect-ratio: 530/398;
   position: absolute;
-  top: 50%;
-  left: 50%;
+  /* top: 50%; - udkommenterer poisiton så den via javascript kan gøre det random
+  left: 50%; */
 }
 #godpop_sprite {
   width: 100%;
@@ -205,8 +205,8 @@ nav {
   width: 8%;
   aspect-ratio: 530/398;
   position: absolute;
-  top: 20%;
-  left: 20%;
+  /* top: 20%; - udkommenterer poisiton så den via javascript kan gøre det random
+  left: 20%; */
 }
 #ondpop_sprite {
   width: 100%;
@@ -216,12 +216,49 @@ nav {
 }
 /* positioner */
 
+.pos1 {
+  left: 20%;
+}
+
+.pos2 {
+  left: 30%;
+}
+.pos3 {
+  left: 40%;
+}
+
+.pos4 {
+  left: 60%;
+}
+.pos5 {
+  left: 80%;
+}
+
+.pos6 {
+  left: 90%;
+}
+
+/* delay */
+.delay1 {
+  animation-delay: 0s;
+}
+.delay2 {
+  animation-delay: 0.2s;
+}
+.delay3 {
+  animation-delay: 0.3s;
+}
+.delay4 {
+  animation-delay: 0.4s;
+}
+
 /* animationer */
 .flyv {
   animation-name: flying_kf;
   animation-duration: 6s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
+  animation-fill-mode: both;
 }
 @keyframes flying_kf {
   0% {
@@ -269,21 +306,5 @@ nav {
 
   100% {
     transform: rotate(360deg);
-  }
-}
-
-.zoom_out {
-  animation-name: zoom_out_kf;
-  animation-duration: 1.5s;
-  animation-timing-function: linear;
-  animation-fill-mode: forwards;
-}
-
-@keyframes zoom_out_kf {
-  from {
-    scale: 100%;
-  }
-  to {
-    scale: 10%;
   }
 }
