@@ -2,13 +2,15 @@ window.addEventListener("load", sidenVises);
 
 // Opretter variabeler - Start af en variabel (i dette tilfælde er variablen point) hedder let og skal altid være under window
 let point;
+let liv;
 
 const god1 = document.querySelector("#godpop_container");
-
 const ond1 = document.querySelector("#ondpop_container");
 
 function sidenVises() {
   console.log("sidenVises");
+
+  //Gør startknap klikbar - husk at slette når spillet er færdigt
   startSpillet();
 }
 
@@ -16,9 +18,21 @@ function startSpillet() {
   console.log("startSpillet");
   // Nulstil point
   point = 0;
-
   // Udskriv point
   document.querySelector("#point_vis").textContent = "Point = " + point;
+
+  // indsæt liv
+  liv = 3;
+  // udskriv liv
+  document.querySelector("#liv1").classList.remove("gray");
+  document.querySelector("#liv2").classList.remove("gray");
+  document.querySelector("#liv3").classList.remove("gray");
+
+  //start timer
+  document.querySelector("#time_sprite").classList.add("time");
+
+  //stopSpillet - man vinder eller taber alt efter point
+  // document.querySelector("time_sprite").addEventListener("animationend", stopSpillet);
 
   //start flying animationer på god samt random delay og poisition
   god1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
@@ -67,11 +81,16 @@ function ondClickHandler() {
   //frys flyv animation
   ond1.classList.add("frys");
   //start forsvind-aniamtion på ond - fungere ikke
-  document.querySelector("#ondpop_sprite").classList.add("forsvind");
+  document.querySelector("#ondpop_sprite").classList.add("drej");
   // træk 1 point fra
   point--;
   // Udskriv point
   document.querySelector("#point_vis").textContent = "Point = " + point;
+
+  //Træk en fra liv og udskriv
+  document.querySelector("#liv" + liv).classList.add("gray");
+  liv--;
+
   //forsvind-animation færdig
   ond1.addEventListener("animationend", ondReset);
   // Sluk for "klik"/"mousedown" så man ikke kan klikke flere gange
@@ -89,6 +108,11 @@ function ondReset() {
   ond1.classList.add("flyv", "pos" + nyRand(6), "delay" + nyRand(4));
   // gør så man kan klikke på god igen
   ond1.addEventListener("mousedown", ondClickHandler);
+}
+
+function stopSpillet() {
+  console.log("stopSpillet");
+  document.querySelector("#time_sprite").classList.remove("time");
 }
 
 // Random poisitioner
