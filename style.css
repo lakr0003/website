@@ -5,7 +5,7 @@
   box-sizing: border-box;
 }
 
-/* menu */
+/***************** menu *******************/
 
 header {
   position: sticky;
@@ -56,7 +56,7 @@ nav {
 .menu a:hover {
   color: #ffffff;
 }
-/* spil */
+/*********************** spil ****************************/
 #screen {
   width: 100%;
   aspect-ratio: 16/9;
@@ -116,7 +116,7 @@ nav {
   left: 0;
 }
 
-/** baggrunde **/
+/*********************** baggrunde ****************************/
 #start_background {
   width: 100%;
   height: 100%;
@@ -158,7 +158,7 @@ nav {
   pointer-events: none;
 }
 
-/* ui-elementer */
+/************************ UI-elementer ****************************/
 #score_board {
   width: 20%;
   aspect-ratio: 799/250;
@@ -168,7 +168,7 @@ nav {
   /* background-image: url(SVG/point.svg); */
   background-size: cover;
 }
-/** liv **/
+/*********** liv **********/
 #life_board {
   width: 20%;
   position: absolute;
@@ -196,7 +196,7 @@ nav {
   background-image: url(SVG/ond.svg);
 }
 
-/** timer **/
+/********** timer ***********/
 #time_board {
   width: 100%;
   height: 100%;
@@ -246,35 +246,42 @@ nav {
     background-color: red;
   }
 }
-
+/*********************** elementer ****************************/
 /* god/ond */
-#godpop_container {
+#godpop_container,
+#godpop_container1,
+#godpop_container2 {
   width: 8%;
   aspect-ratio: 106.11/79.52;
   position: absolute;
   /* top: 50%; - udkommenterer poisiton så den via javascript kan gøre det random
   left: 50%; */
 }
-#godpop_sprite {
+#godpop_sprite,
+#godpop_sprite1,
+#godpop_sprite2 {
   width: 100%;
   height: 100%;
   background-image: url(SVG/god.svg);
   background-size: cover;
 }
-#ondpop_container {
+#ondpop_container,
+#ondpop_container1 {
   width: 8%;
   aspect-ratio: 106.11/79.52;
   position: absolute;
   /* top: 20%; - udkommenterer poisiton så den via javascript kan gøre det random
   left: 20%; */
 }
-#ondpop_sprite {
+#ondpop_sprite,
+#ondpop_sprite1 {
   width: 100%;
   height: 100%;
   background-image: url(SVG/ond.svg);
   background-size: cover;
 }
-/* positioner */
+
+/*********************** positioner ****************************/
 
 .pos1 {
   left: 20%;
@@ -298,7 +305,7 @@ nav {
   left: 90%;
 }
 
-/* delay */
+/*********************** delay ****************************/
 .delay1 {
   animation-delay: 0s;
 }
@@ -312,7 +319,7 @@ nav {
   animation-delay: 0.6s;
 }
 
-/* animationer */
+/*********************** animationer ****************************/
 .flyv {
   animation-name: flying_kf;
   animation-duration: 6s;
@@ -320,6 +327,18 @@ nav {
   animation-timing-function: linear;
   animation-fill-mode: both;
 }
+
+.speed1 {
+  animation-duration: 6s;
+}
+
+.speed2 {
+  animation-duration: 4s;
+}
+.speed3 {
+  animation-duration: 2s;
+}
+
 @keyframes flying_kf {
   0% {
     translate: 0 900%;
