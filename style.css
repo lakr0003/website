@@ -70,14 +70,43 @@ nav {
   top: 0;
   left: 0;
 }
+.skjul {
+  display: none;
+}
 
 #start {
   width: 100%;
   height: 100%;
-  position: absolute;
   top: 0;
   left: 0;
-  display: none;
+  position: absolute;
+  background-image: url(svg/startskærm_2.png);
+  background-size: cover;
+}
+
+#start_knap {
+  background-image: url(SVG/play.svg);
+  aspect-ratio: 79.23/88.74;
+  /* background-color: cornflowerblue;
+  color: violet;
+  font-size: 3cqw;
+  padding: 2cqw; */
+  position: absolute;
+  width: 5%;
+  top: 82%;
+  right: 22%;
+  cursor: pointer;
+  animation-name: start_knap_kf;
+  animation-duration: 0.7s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes start_knap_kf {
+  100% {
+    scale: 1.2;
+  }
 }
 
 #game_over {
@@ -86,7 +115,33 @@ nav {
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
+  background-image: url(SVG/slutskærm.png);
+  background-size: cover;
+}
+
+#genstart1 {
+  background-image: url(SVG/play.svg);
+  aspect-ratio: 79.23/88.74;
+  /* background-color: cornflowerblue;
+  color: violet;
+  font-size: 3cqw;
+  padding: 2cqw; */
+  position: absolute;
+  width: 5%;
+  top: 78%;
+  right: 19%;
+  cursor: pointer;
+  animation-name: pulse_kf;
+  animation-duration: 0.7s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
 }
 
 #level_complete {
@@ -95,7 +150,33 @@ nav {
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
+  background-image: url(SVG/slutskærm.vind.png);
+  background-size: cover;
+}
+
+#genstart2 {
+  background-image: url(SVG/play.svg);
+  aspect-ratio: 79.23/88.74;
+  /* background-color: cornflowerblue;
+  color: violet;
+  font-size: 3cqw;
+  padding: 2cqw; */
+  position: absolute;
+  width: 5%;
+  top: 78%;
+  right: 19%;
+  cursor: pointer;
+  animation-name: pulse_kf;
+  animation-duration: 0.7s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
 }
 
 #game_background {
@@ -116,39 +197,6 @@ nav {
   left: 0;
 }
 
-/*********************** baggrunde ****************************/
-#start_background {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background-image: url(svg/startskærm_1.svg);
-  background-size: cover;
-  pointer-events: none;
-}
-
-/* #game_foreground {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background-image: url(svg/forgrund.svg);
-  background-size: cover;
-} */
-
-/* #game_mellemgrund {
-  width: 100%;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background-image: url(svg/mellemgrund.svg);
-  background-size: cover;
-  pointer-events: none;
-} */
-
 #game_ui {
   width: 100%;
   height: 100%;
@@ -158,6 +206,15 @@ nav {
   pointer-events: none;
 }
 
+/************** forside *************/
+#start_background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-image: url(svg/startskærm_1.svg);
+  background-size: cover;
+  pointer-events: none;
+}
 /************************ UI-elementer ****************************/
 #score_board {
   width: 20%;
@@ -221,7 +278,7 @@ nav {
   width: 4%;
   aspect-ratio: 93.22/138;
   background-image: url(SVG/tid.svg);
-  background-image: cover;
+  background-size: cover;
   top: 4%;
   left: 3%;
 }
@@ -322,18 +379,18 @@ nav {
 /*********************** animationer ****************************/
 .flyv {
   animation-name: flying_kf;
-  animation-duration: 6s;
+  animation-duration: 4s;
   animation-iteration-count: infinite;
   animation-timing-function: linear;
   animation-fill-mode: both;
 }
 
 .speed1 {
-  animation-duration: 6s;
+  animation-duration: 4s;
 }
 
 .speed2 {
-  animation-duration: 4s;
+  animation-duration: 3s;
 }
 .speed3 {
   animation-duration: 2s;
