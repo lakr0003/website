@@ -116,6 +116,15 @@ function godClickHandler() {
   this.removeEventListener("mousedown", godClickHandler);
   //forsvind-animation færdig
   this.addEventListener("animationend", godReset);
+
+  //lydeffekt på god
+  if (Math.random() < 0.5) {
+    //spil den ene lyd
+    document.querySelector("#sound_coin").play();
+  } else {
+    //spil den anden lyd
+    document.querySelector("#sound_coin1").play();
+  }
 }
 function godReset() {
   console.log("godReset");
@@ -170,6 +179,15 @@ function ondClickHandler() {
   this.addEventListener("animationend", ondReset);
   // Sluk for "klik"/"mousedown" så man ikke kan klikke flere gange
   this.removeEventListener("mousedown", ondClickHandler);
+
+  //lydeffekt på god
+  if (Math.random() < 0.5) {
+    //spil den ene lyd
+    document.querySelector("#sound_coin").play();
+  } else {
+    //spil den anden lyd
+    document.querySelector("#sound_coin1").play();
+  }
 }
 
 function ondReset() {
