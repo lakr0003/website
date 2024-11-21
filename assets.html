@@ -4,13 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
 
     <title>Assetsliste</title>
 </head>
 
 <body>
     <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="SVG/logo.svg" alt="logo">
+            </a>
+        </div>
         <nav>
             <ul class="menu">
                 <li><a href="index.html">Forside</a></li>
@@ -22,6 +31,69 @@
         </nav>
     </header>
     <main>
+        <h2>Mine baggrunde til spillet:</h2>
+        <div class="grid">
+            <div>
+                <h3>Forside</h3>
+                <img src="SVG/forside.png" alt="forside">
+            </div>
+            <div>
+                <h3>Start-skærm</h3>
+                <img src="SVG/start.skærm.png" alt="startskærm">
+            </div>
+            <div>
+                <h3>Baggrund til spillet</h3>
+                <img src="SVG/bak.png" alt="baggrund til spillet">
+            </div>
+            <div>
+                <h3>Taber-skærm</h3>
+                <img src="SVG/slut.skærm.tab.png" alt="slutksærm når man vinder">
+            </div>
+            <div>
+                <h3>Vinder-skærm</h3>
+                <img src="SVG/slut.skærm.vind.png" alt="slutksærm når man taber">
+            </div>
+        </div>
+
+        <h2 class="padding">Mine elementer:</h2>
+        <div class="elementer grid1">
+
+            <div>
+                <h3>God</h3>
+                <img src="SVG/god.svg" alt="god">
+            </div>
+            <div>
+                <h3>Ond</h3>
+                <img src="SVG/ond.svg" alt="ond">
+            </div>
+            <div>
+                <h3>Pelle vinder</h3>
+                <img src="SVG/pelle start.svg" alt="glad">
+            </div>
+            <div>
+                <h3>Pelle taber</h3>
+                <img src="SVG/pelle tab.svg" alt="tab">
+            </div>
+            <div>
+                <h3>Logo</h3>
+                <img src="SVG/logo.svg" alt="logo">
+            </div>
+            <div>
+                <h3>Play-knap</h3>
+                <img src="SVG/play.svg" alt="playknap">
+            </div>
+            <div>
+                <h3>Tid</h3>
+                <img src="SVG/tid.svg" alt="tid">
+            </div>
+        </div>
+        <h2 class="padding">Mine lydeffekter:</h2>
+        <div id="sounds1" class="grid2">
+            <audio src="lyd_mp3/Krawp1.mp3" id="sound_god1" controls></audio>
+            <audio src="lyd_mp3/Mhhhh.mp3" id="sound_god2" controls></audio>
+            <audio src="lyd_mp3/Av.mp3" id="sound_ond1" controls></audio>
+            <audio src="lyd_mp3/aahhh.mp3" id="sound_ond2" controls></audio>
+        </div>
     </main>
     <footer>
     </footer>

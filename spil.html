@@ -4,12 +4,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>Spil</title>
 </head>
 
 <body>
     <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="SVG/logo.svg" alt="logo">
+            </a>
+        </div>
         <nav>
             <ul class="menu">
                 <li><a href="index.html">Forside</a></li>
@@ -55,7 +63,6 @@
                         <div id="time_container">
                             <div id="time_sprite" class=""></div>
                         </div>
-
                     </div>
                 </div>
                 <div id="tid_img"></div>
@@ -66,6 +73,8 @@
                 </div>
             </div>
             <div id="game_over">
+                <div id="game_over_loser">
+                </div>
                 <div id="genstart1"></div>
             </div>
             <div id="level_complete">
@@ -74,10 +83,10 @@
 
         </div>
         <div id="sounds">
-            <audio src=""></audio>
-            <audio src=""></audio>
-            <audio src=""></audio>
-            <audio src=""></audio>
+            <audio src="lyd_mp3/Krawp1.mp3" id="sound_god1" controls></audio>
+            <audio src="lyd_mp3/Mhhhh.mp3" id="sound_god2" controls></audio>
+            <audio src="lyd_mp3/Av.mp3" id="sound_ond1" controls></audio>
+            <audio src="lyd_mp3/aahhh.mp3" id="sound_ond2" controls></audio>
         </div>
     </main>
     <footer>

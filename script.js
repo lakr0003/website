@@ -21,7 +21,6 @@ function sidenVises() {
   document.querySelector("#start").classList.remove("skjul");
   // Klik på start knap
   document.querySelector("#start_knap").addEventListener("click", startSpillet);
-
   //startSpillet(); // slettet nu pga. vi har lavet startskærm/knap
 }
 
@@ -120,10 +119,10 @@ function godClickHandler() {
   //lydeffekt på god
   if (Math.random() < 0.5) {
     //spil den ene lyd
-    document.querySelector("#sound_coin").play();
+    document.querySelector("#sound_god1").play();
   } else {
     //spil den anden lyd
-    document.querySelector("#sound_coin1").play();
+    document.querySelector("#sound_god2").play();
   }
 }
 function godReset() {
@@ -183,10 +182,10 @@ function ondClickHandler() {
   //lydeffekt på god
   if (Math.random() < 0.5) {
     //spil den ene lyd
-    document.querySelector("#sound_coin").play();
+    document.querySelector("#sound_ond1").play();
   } else {
     //spil den anden lyd
-    document.querySelector("#sound_coin1").play();
+    document.querySelector("#sound_ond2").play();
   }
 }
 
@@ -263,14 +262,17 @@ function gameover() {
   // Vis game_over skærm
   document.querySelector("#game_over").classList.remove("skjul");
 
+  //sæt lyd på til slut
+  //  document.querySelector("#sound_end").play();
+
   //denne del er udkommenteret da jeg skriver det på min slutskræm, dog skal det nok ændres...
   // en besked til brugeren - hvis man mister alle sine (liv er 0) liv så kommer der en besked frem og hvis man bare ikke når at få nok point, så kommer der en anden tekst
   //ved at benutte math random kan bman lave svaret forskelligt - f,.eks ved level complete - det vil man så skrive is tedet fpr liv
-  // if (liv <= 0) {
-  //   document.querySelector("#game_over_loser").textContent = "Du tabte, du har ikke flere liv";
-  // } else {
-  //   document.querySelector("#game_over_loser").textContent = "Du tabte, du fik kun " + points + " point";
-  // }
+  if (liv <= 0) {
+    document.querySelector("#game_over_loser").textContent = "Du tabte, du har ikke flere liv!";
+  } else {
+    document.querySelector("#game_over_loser").textContent = "Du tabte, du fik kun " + point + " point";
+  }
 
   // Klik på genstart1
   document.querySelector("#genstart1").addEventListener("click", startSpillet);
